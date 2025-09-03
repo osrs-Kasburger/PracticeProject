@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://et6e4x0l52h3"]
+
+[ext_resource type="Script" uid="uid://bj5uo74n8f732" path="res://Main/Scripts/GameManager.cs" id="1_0v2ff"]
+[ext_resource type="PackedScene" uid="uid://cy60emtnqs436" path="res://Main/Prefabs/Player.tscn" id="2_yuhm7"]
+
+[node name="World" type="Node2D"]
+script = ExtResource("1_0v2ff")
+
+[node name="Player" parent="." instance=ExtResource("2_yuhm7")]
